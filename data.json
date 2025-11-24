@@ -1,0 +1,74 @@
+
+[ 
+
+{
+    "nome": "JavaScript",
+    "descricao": "Linguagem de programação interpretada, estruturada, de script em alto nível com tipagem dinâmica fraca e multiparadigma.",
+    "ano": 1995,
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript"
+},
+
+{
+    "nome": "Python",
+    "descricao": "Linguagem de programação de alto nível, interpretada de script, imperativa, orientada a objetos, funcional, de tipagem dinâmica e forte",
+    "ano": "1991",
+    "link": "https://docs.python.org/3/"
+},
+
+{
+    "nome": "Java",
+    "descricao": "Linguagem de programação orientada a objetos, baseada em classes, projetada para ter o mínimo de dependências de implementação possível.",
+    "ano": 1995,
+    "link": "https://docs.oracle.com/en/java/"
+},
+
+{
+    "nome": "C#",
+    "descricao": "Linguagem de programação orientada a objetos, desenvolvida pela Microsoft como parte da plataforma .NET.",
+    "ano": 2000,
+    "link": "https://docs.microsoft.com/en-us/dotnet/csharp/"
+},
+
+{
+    "nome": "PHP",
+    "descricao": "Linguagem de script de uso geral, especialmente adequada para desenvolvimento web e que pode ser embutida em HTML.",
+    "ano": 1995,
+    "link": "https://www.php.net/docs.php"
+},
+
+{
+    "nome": "Ruby",
+    "descricao": "Linguagem de programação interpretada, de alto nível, de propósito geral, que suporta múltiplos paradigmas de programação.",
+    "ano": 1995,
+    "link": "https://www.ruby-lang.org/en/documentation/"
+},
+
+{
+    "nome": "Go",
+    "descricao": "Linguagem de programação compilada e concorrente desenvolvida pelo Google.",
+    "ano": 2009,
+    "link": "https://golang.org/doc/"
+},
+
+{
+    "nome": "Swift",
+    "descricao": "Linguagem de programação compilada, de propósito geral, desenvolvida pela Apple para iOS, macOS, watchOS, tvOS e Linux.",
+    "ano": 2014,
+    "link": "https://developer.apple.com/swift/documentation/"
+},
+
+{
+    "nome": "TypeScript",
+    "descricao": "Superset de JavaScript que adiciona tipagem estática opcional à linguagem.",
+    "ano": 2012,
+    "link": "https://www.typescriptlang.org/docs/"
+},
+
+{
+    "nome": "Kotlin",
+    "descricao": "Linguagem de programação de tipagem estática que roda na Máquina Virtual Java e também pode ser compilada para JavaScript ou código nativo.",
+    "ano": 2011,
+    "link": "https://kotlinlang.org/docs/reference/"
+}
+
+]
